@@ -21,7 +21,7 @@ describe('Создание новой стажировки работодате�
         // Нажатие и ввод в первое поле формы стажировки
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(1) > div > input', { timeout: 10000 })
             .should('be.visible')  // Можно оставить проверку на видимость, но она не помешает
-            .type('блабла', { force: true });  // Принудительное выполнение действия
+            .type('ааааа', { force: true });  // Принудительное выполнение действия
 
         // Нажимаем на кастомный select, чтобы раскрыть список
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(2) > div > div > div.form-select__selected', { timeout: 10000 })
@@ -42,24 +42,24 @@ describe('Создание новой стажировки работодате�
         // Нажимаем на кнопку по вашему запросу
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(4) > div.form-control--responsive.form-control > input', { timeout: 10000 })
             .should('be.visible')  // Проверка на видимость элемента
-            .type('2025-05-19');  // Ввод даты в правильном формате для поля типа "date"
+            .type('2025-09-15');  // Ввод даты в правильном формате для поля типа "date"
 
         // Ввод второй даты
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(5) > div > input', { timeout: 10000 })
             .should('be.visible')
-            .type('2025-05-20');
+            .type('2025-09-17');
 
         // Ввод описания стажировки
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(6) > div > textarea', { timeout: 10000 })
             .should('be.visible')
             .click()
-            .type('бдфоащфощк')
+            .type('ыоашщошоавшпо')
 
         // Ввод описания условий стажировки
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div:nth-child(1) > div.form__labels > div > div:nth-child(7) > div > textarea', { timeout: 10000 })
             .should('be.visible')
             .click()
-            .type('бдфоащфощк');
+            .type('йцукенгшщзвапрол');
 
         // Клик по кнопке "Создать" внизу формы с принудительным нажатием
         cy.get('body > div:nth-child(21) > div.desktop-modal > div > div.vacancy-add-form-wrapper > form > div.form__buttons > div > button', { timeout: 10000 })
